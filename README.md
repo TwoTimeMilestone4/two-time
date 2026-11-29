@@ -1,4 +1,9 @@
 # ꥟ two-time — lore-coding
+> [!WARNING]
+> **Fan-made project notice:** Milestone4TwoTime Linux and `two-time` are unofficial fan projects, not affiliated with or endorsed by Roblox, *Forsaken*, or their developers. Two Time, Azure, The Spawn cult lore, and the Family Home for the Reborn are fictional roleplay themes—not real cult or religious beliefs. The maintainer is not a Spawnist; this is roleplay and a Linux hobby only.
+>
+> `two-time` is a custom Rust login shell and roleplay project. Use it at your own risk. Back up your system before installation and do not use it on production systems.
+
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
 [![All Contributors](https://img.shields.io/badge/all_contributors-2-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
